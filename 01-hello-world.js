@@ -1,4 +1,4 @@
-const name = "JavaScript";
+const name = "Node.js";
 
 function sayHello(name) {
     return `Привет, ${name}!`;
